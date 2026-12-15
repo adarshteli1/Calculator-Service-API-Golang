@@ -16,14 +16,14 @@ func Calculate(num1 float64, num2 float64, op string) (float64, error) {
 		answer = num1 * num2
 	case "/":
 		if num2 == 0.0 {
-			return 0, errors.New("Cannot Divide By Zero")
+			return 0, errors.New("cannot Divide By Zero")
 		} else {
 			answer = num1 / num2
 
 		}
 
 	default:
-		return 0, errors.New("Invalid operator")
+		return 0, errors.New("invalid operator")
 
 	}
 	return answer, nil
