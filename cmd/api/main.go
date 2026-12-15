@@ -27,7 +27,7 @@ func main() {
 	router := gin.New()
 	router.Use(gin.Logger())
 
-	routes.StaticRoutes(router)
+	routes.StaticRoutes(router, version)
 
 	fmt.Println("Starting Router")
 	router.Run(":" + port)
