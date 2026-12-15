@@ -3,9 +3,11 @@ package main
 import (
 	"Calculator/internal/routes"
 	"fmt"
+	"log"
 	"os"
 
 	"github.com/gin-gonic/gin"
+	"github.com/joho/godotenv"
 )
 
 func main() {
@@ -14,7 +16,6 @@ func main() {
 	if err != nil {
 		log.Fatal("Error Loading the .env File")
 	}
-
 
 	port := os.Getenv("PORT")
 	if port == "" {

@@ -12,7 +12,7 @@ import (
 type Request struct {
 	Operand1  *float64 `json:"operand1" binding:"required"`
 	Operand2  *float64 `json:"operand2" binding:"required"`
-	Operation string  `json:"operation" binding:"required"`
+	Operation string   `json:"operation" binding:"required"`
 }
 type Response struct {
 	Operand1      float64 `json:"operand1"`
@@ -41,7 +41,7 @@ func CalculateHandler() gin.HandlerFunc {
 			return
 		}
 		t := time.Now()
-		executime := t.Sub(start)  // Or could have written as executiontime:=time.Now().Sub(start)
+		executime := t.Sub(start) // Or could have written as executiontime:=time.Now().Sub(start)
 
 		answer := Response{
 			Operand1:      *calculate.Operand1,
