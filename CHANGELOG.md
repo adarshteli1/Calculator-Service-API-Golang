@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.2.0](https://github.com/adarshteli1/Calculator-Service-API-Golang/compare/v1.1.0...v1.2.0) (2026-12-16)
+
+
+### Features
+
+* adding dockerfile ([bc9d3f3](https://github.com/adarshteli1/Calculator-Service-API-Golang/commit/bc9d3f378cc7eb1a089d37b18ab7d4aa4d66a1bc))
+
+
+### Bug Fixes
+
+* updating audit ([dc7e234](https://github.com/adarshteli1/Calculator-Service-API-Golang/commit/dc7e23423cb0bf2875d29f3859f2897e84ee35a0))
+
 ## [1.1.0](https://github.com/adarshteli1/Calculator-Service-API-Golang/compare/v1.0.0...v1.1.0) (2026-12-16)
 
 
